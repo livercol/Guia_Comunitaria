@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guía Completa y Fácil: Visa R-ETPV a Cédula de Extranjería (2026)</title>
+  <style>
+    :root {
+      --navy: #0F2240;
+      --teal: #008080;
+      --green: #00BA74;
+      --cyan: #00C3FF;
+      --bg: #F4F7FA;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --red: #DC2626;
+      --red-bg: #FEF2F2;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #F4F7FA;
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 50px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0F2240 0%, #0A3D4C 100%);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 36px 20px 34px;
+      border-bottom: 4px solid var(--cyan);
+    }
+
+    header .tag {
+      display: inline-block;
+      background: rgba(0, 195, 255, 0.2);
+      color: #A5F3FC;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    header h1 { font-size: clamp(1.55rem, 4vw, 2.2rem); margin-bottom: 8px; }
+    header p { color: #CBD5E1; max-width: 640px; margin: 0 auto; font-size: 0.98rem; }
+
+    .container { max-width: 820px; margin: -20px auto 0; padding: 0 16px; }
+
+    /* Progress & Summary */
+    .progress-card {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 16px 20px;
+      box-shadow: 0 8px 24px rgba(15, 34, 64, 0.08);
+      margin-bottom: 18px;
+      border: 1px solid #E2E8F0;
+    }
+
+    .progress-info {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .progress-bar { height: 12px; background: #E2E8F0; border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--green), var(--cyan)); transition: width 0.35s ease; }
+
+    /* Costs Overview Table */
+    .cost-summary {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      box-shadow: 0 6px 18px rgba(15, 34, 64, 0.06);
+      border: 1px solid #CBD5E1;
+    }
+
+    .cost-summary h2 {
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cost-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .cost-table th, .cost-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #E2E8F0; }
+    .cost-table th { color: var(--muted); font-weight: 600; font-size: 0.82rem; text-transform: uppercase; }
+    .cost-table tr:last-child td { border-bottom: none; font-weight: 700; color: var(--navy); }
+    .cost-note { font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
+
+    /* Step Cards */
+    .step-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 18px rgba(15, 34, 64, 0.06);
+      border-left: 6px solid var(--navy);
+      transition: transform 0.2s ease;
+    }
+
+    .step-card:hover { transform: translateY(-2px); }
+    .step-card.s0 { border-left-color: #E11D48; }
+    .step-card.s1 { border-left-color: #1E40AF; }
+    .step-card.s2 { border-left-color: #0D9488; }
+    .step-card.s3 { border-left-color: #0284C7; }
+    .step-card.s4 { border-left-color: #D97706; }
+    .step-card.s5 { border-left-color: #6366F1; }
+
+    .step-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .step-head-left { display: flex; align-items: center; gap: 14px; }
+
+    .step-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #F1F5F9;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .step-head h2 { font-size: 1.15rem; color: var(--navy); }
+    .step-head small { color: var(--muted); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+
+    .price-badge {
+      background: #EFF6FF;
+      color: #1E40AF;
+      border: 1px solid #BFDBFE;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .price-badge.free { background: #F0FDF4; color: #166534; border-color: #BBF7D0; }
+
+    .checklist { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.95rem; color: #334155; }
+    .checklist input[type="checkbox"] { width: 19px; height: 19px; margin-top: 2px; accent-color: var(--green); cursor: pointer; flex-shrink: 0; }
+    .checklist label { cursor: pointer; }
+    .checklist li.done label { text-decoration: line-through; color: #94A3B8; }
+
+    /* Entity Links Box */
+    .links-box {
+      margin-top: 14px;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+    }
+
+    .links-box strong.links-title { color: var(--navy); display: block; margin-bottom: 6px; }
+    .links-box a { color: #0369A1; font-weight: 600; text-decoration: none; }
+    .links-box a:hover { text-decoration: underline; }
+    .search-hint { color: var(--muted); font-size: 0.82rem; }
+
+    .tip { margin-top: 12px; padding: 12px 14px; border-radius: 12px; font-size: 0.88rem; }
+    .tip-warn { background: var(--red-bg); color: #7F1D1D; border: 1px solid #FECACA; }
+    .tip-ok { background: #F0FDF4; color: #14532D; border: 1px solid #BBF7D0; }
+
+    /* Errors summary */
+    .errors-box {
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 22px;
+      margin-top: 24px;
+      border: 2px solid #FECACA;
+      box-shadow: 0 6px 18px rgba(220, 38, 38, 0.08);
+    }
+
+    .errors-box h3 { color: var(--red); margin-bottom: 12px; font-size: 1.12rem; }
+    .errors-box ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.93rem; }
+
+    /* Contact */
+    .contact-card {
+      background: linear-gradient(135deg, #0F2240, #0A3D4C);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 26px 20px;
+      text-align: center;
+      margin-top: 24px;
+    }
+
+    .contact-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .contact-card p { color: #CBD5E1; font-size: 0.95rem; margin-bottom: 16px; }
+    .btn-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn { padding: 12px 22px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px; }
+    .btn-wa { background: #25D366; color: #FFFFFF; }
+    .btn-mail { background: #FFFFFF; color: var(--navy); }
+
+    footer { text-align: center; color: var(--muted); font-size: 0.83rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="tag">🇻🇪 ➡️ 🇨🇴 Guía Completa y Sencilla · Tarifas 2026</div>
+    <h1>De Visa R-ETPV a Cédula de Extranjería</h1>
+    <p>Incluye trámite de antecedentes penales en Venezuela, apostilla, estudio de Migración Colombia, enlaces oficiales y costos aproximados por cada gestión.</p>
+  </header>
+
+  <div class="container">
+
+    <!-- PROGRESO -->
+    <div class="progress-card">
+      <div class="progress-info">
+        <span>Tu avance en el trámite</span>
+        <span id="pct">0% listo</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="fill"></div>
+      </div>
+    </div>
+
+    <!-- RESUMEN DE COSTOS 2026 -->
+    <div class="cost-summary">
+      <h2>💰 Resumen de costos aproximados (Tarifas 2026)</h2>
+      <table class="cost-table">
+        <thead>
+          <tr>
+            <th>Trámite / Entidad</th>
+            <th>Valor aproximado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Antecedentes Penales y Apostilla Electrónica (Venezuela)</td>
+            <td>Gratis (posible arancel mínimo en Bs.)</td>
+          </tr>
+          <tr>
+            <td>Certificado de Movimientos Migratorios (Migración Colombia, si aplica)</td>
+            <td>$89.000 COP</td>
+          </tr>
+          <tr>
+            <td>Estudio de solicitud Visa R-ETPV (Cancillería)</td>
+            <td>USD $56</td>
+          </tr>
+          <tr>
+            <td>Expedición e-Visa R-ETPV (Cancillería, solo si aprueban)</td>
+            <td>USD $183</td>
+          </tr>
+          <tr>
+            <td>Cédula de Extranjería primera vez (Migración Colombia)</td>
+            <td>$294.000 COP</td>
+          </tr>
+          <tr>
+            <td>DIAN (RUT) y actualización de datos en bancos</td>
+            <td>Gratis ($0)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="cost-note">*Los valores en USD se pagan en pesos colombianos según la tasa oficial fijada por Cancillería. Las tarifas de Cancillería (Res. 3969/2026) y Migración Colombia (Res. 0599/2026) no incluyen impuesto de timbre ni posibles costos de trámites de tránsito/SIMIT si tienes multas.</p>
+    </div>
+
+    <!-- PASO 1: VENEZUELA -->
+    <div class="step-card s0">
+      <div class="step-head">
+        <div class="step-head-left">
+          <div class="step-num">🇻🇪</div>
+          <div>
+            <small>Paso 1 de 6 · En Venezuela (100% en línea)</small>
+            <h2>Antecedentes Penales y Apostilla</h2>
+          </div>
+        </div>
+        <span class="price-badge free">Gratis</span>
+      </div>
+      <ul class="checklist">
+        <li><input type="checkbox" id="p1"><label for="p1">Solicita el <strong>Certificado de Antecedentes Penales</strong> en línea (necesitas tu cédula venezolana y correo electrónico).</label></li>
+        <li><input type="checkbox" id="p2"><label for="p2">Una vez emitido, ingresa al sistema <strong>SLAE</strong> y solicita la <strong>Apostilla Electrónica</strong> de tus antecedentes penales.</label></li>
+        <li><input type="checkbox" id="p3"><label for="p3">Descarga y guarda ambos PDF (Certificado y Apostilla) que te llegarán al correo.</label></li>
+      </ul>
+      <div class="links-box">
+        <strong class="links-title">🔗 Enlaces oficiales / Cómo buscar en Google:</strong>
+        • Antecedentes: <a href="https://certificacioninternacional.mijp.gob.ve" target="_blank">certificacioninternacional.mijp.gob.ve</a> <span class="search-hint">(Buscar: "antecedentes penales MPPRIJP Venezuela")</span><br>
+        • Apostilla: <a href="http://legalizacionve.mppre.gob.ve" target="_blank">legalizacionve.mppre.gob.ve</a> <span class="search-hint">(Buscar: "apostilla electrónica SLAE MPPRE")</span>
+      </div>
+    </div>
+
+    <!-- PASO 2: DOCUMENTOS BASE -->
+    <div class="step-card s1">
+      <div class="step-head">
+        <div class="step-head-left">
+          <div class="step-num">📄</div>
+          <div>
+            <small>Paso 2 de 6 · Preparación</small>
+            <h2>Documentos Base (Sin pasaporte vigente)</h2>
+          </div>
+        </div>
+        <span class="price-badge free">$0 (Digitalizar)</span>
+      </div>
+      <ul class="checklist">
+        <li><input type="checkbox" id="p4"><label for="p4">Escanea tu <strong>pasaporte</strong> en PDF a color (aunque esté vencido, máx. 10 MB).</label></li>
+        <li><input type="checkbox" id="p5"><label for="p5">Escanea tu <strong>PPT</strong> por ambas caras en PDF.</label></li>
+        <li><input type="checkbox" id="p6"><label for="p6">Ten una <strong>foto digital</strong> fondo blanco (JPG, sin gafas ni accesorios).</label></li>
+        <li><input type="checkbox" id="p7"><label for="p7">Ten a la mano el PDF de tus <strong>antecedentes penales apostillados</strong> del Paso 1.</label></li>
+      </ul>
+      <div class="tip tip-warn">
+        <strong>Ojo:</strong> Anota la fecha exacta de emisión y vencimiento de tu pasaporte. Tendrás que escribir exactamente la misma en Cancillería y en Migración Colombia.
+      </div>
+    </div>
+
+    <!-- PASO 3: ESTUDIO MIGRACIÓN COLOMBIA (MOVIMIENTOS MIGRATORIOS) -->
+    <div class="step-card s2">
+      <div class="step-head">
+        <div class="step-head-left">
+          <div class="step-num">🕵️</div>
+          <div>
+            <small>Paso 3 de 6 · Si te lo solicitan</small>
+            <h2>Certificado de Movimientos Migratorios</h2>
+          </div>
+        </div>
+        <span class="price-badge">$89.000 COP</span>
+      </div>
+      <ul class="checklist">
+        <li><input type="checkbox" id="p8"><label for="p8">Llena el formulario <strong>e-FUT</strong> de Migración Colombia eligiendo <em>Certificado de Movimientos Migratorios</em>.</label></li>
+        <li><input type="checkbox" id="p9"><label for="p9">Adjunta tu documento de identidad en PDF y realiza el pago en línea (PSE o tarjeta).</label></li>
+        <li><input type="checkbox" id="p10"><label for="p10">Reclama o descarga el certificado (suele tardar hasta 3 días hábiles tras el pago).</label></li>
+      </ul>
+      <div class="links-box">
+        <strong class="links-title">🔗 Enlace oficial / Cómo buscar en Google:</strong>
+        • <a href="https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/certificado-de-movimientos-migratorios" target="_blank">Migración Colombia — Movimientos Migratorios</a> <span class="search-hint">(Buscar: "certificado movimientos migratorios Migración Colombia")</span>
+      </div>
+    </div>
+
+    <!-- PASO 4: CANCILLERÍA -->
+    <div class="step-card s3">
+      <div class="step-head">
+        <div class="step-head-left">
+          <div class="step-num">🏛️</div>
+          <div>
+            <small>Paso 4 de 6 · Cancillería</small>
+            <h2>Solicitud y Pago de Visa R-ETPV</h2>
+          </div>
+        </div>
+        <span class="price-badge">Estudio USD $56 · Visa USD $183</span>
+      </div>
+      <ul class="checklist">
+        <li><input type="checkbox" id="p11"><label for="p11">Ingresa al portal de visas y elige exactamente la categoría <strong>R-ETPV</strong>.</label></li>
+        <li><input type="checkbox" id="p12"><label for="p12">Sube tus archivos PDF, revisa nombres y fechas, y paga el <strong>estudio (USD $56)</strong>.</label></li>
+        <li><input type="checkbox" id="p13"><label for="p13">Cuando te aprueben, paga la <strong>expedición (USD $183)</strong> dentro de los 10 días calendario y descarga tu e-Visa del correo.</label></li>
+      </ul>
+      <div class="links-box">
+        <strong class="links-title">🔗 Enlace oficial / Cómo buscar en Google:</strong>
+        • <a href="https://www.cancilleria.gov.co" target="_blank">cancilleria.gov.co</a> <span class="search-hint">(Buscar: "Cancillería Colombia solicitud de visas en línea")</span>
+      </div>
+      <div class="tip tip-warn">
+        <strong>Evita este error:</strong> No elijas "Residencia General". Debe ser <strong>R-ETPV</strong> para que no te la inadmitan.
+      </div>
+    </div>
+
+    <!-- PASO 5: MIGRACIÓN COLOMBIA (FUT Y CITA CE) -->
+    <div class="step-card s4">
+      <div class="step-head">
+        <div class="step-head-left">
+          <div class="step-num">🪪</div>
+          <div>
+            <small>Paso 5 de 6 · Migración Colombia</small>
+            <h2>FUT, Cita y Cédula de Extranjería</h2>
+          </div>
+        </div>
+        <span class="price-badge">$294.000 COP</span>
+      </div>
+      <ul class="checklist">
+        <li><input type="checkbox" id="p14"><label for="p14">Haz el <strong>FUT</strong> dentro de los <strong>15 días calendario</strong> tras recibir la e-Visa. Sube Pasaporte y e-Visa pulsando el botón verde <strong>CARGAR</strong> en cada uno.</label></li>
+        <li><input type="checkbox" id="p15"><label for="p15">Guarda el correo con tu número <strong>CUT</strong>. No esperes 3 días para buscar cita.</label></li>
+        <li><input type="checkbox" id="p16"><label for="p16">Agenda tu cita de <strong>domingo a jueves a las 5:00 p. m.</strong> (viernes y sábado no hay cupos) eligiendo <em>CÉDULA DE EXTRANJERÍA</em>.</label></li>
+        <li><input type="checkbox" id="p17"><label for="p17">El día de la cita lleva: pasaporte original, e-Visa impresa, comprobante FUT/CUT y tarjeta para pagar <strong>$294.000 COP</strong> (no aceptan efectivo).</label></li>
+      </ul>
+      <div class="links-box">
+        <strong class="links-title">🔗 Enlaces oficiales / Cómo buscar en Google:</strong>
+        • Portal y citas: <a href="https://www.migracioncolombia.gov.co" target="_blank">migracioncolombia.gov.co</a> <span class="search-hint">(Buscar: "Migración Colombia FUT" y "agendamiento de citas Migración Colombia")</span>
+      </div>
+      <div class="tip tip-warn">
+        <strong>¿La página se cae a las 5:00 p. m. (Error 503 o captcha)?</strong> Cierra la pestaña, abre modo incógnito en el celular con <strong>datos móviles (4G/5G)</strong> y confirma rápido apenas salga el chulo verde. Si sigue caída, espera 15–20 minutos.
+      </div>
+    </div>
+
+    <!-- PASO 6: POST-CÉDULA -->
+    <div class="step-card s5">
+      <div class="step-head">
+        <div class="step-head-left">
+          <div class="step-num">🏦</div>
+          <div>
+            <small>Paso 6 de 6 · Con tu CE en mano</small>
+            <h2>Actualiza tus registros en Colombia</h2>
+          </div>
+        </div>
+        <span class="price-badge free">DIAN y Bancos: Gratis</span>
+      </div>
+      <ul class="checklist">
+        <li><input type="checkbox" id="p18"><label for="p18"><strong>SIMIT / RUNT:</strong> Verifica multas y actualiza tu licencia de conducción.</label></li>
+        <li><input type="checkbox" id="p19"><label for="p19"><strong>DIAN (RUT):</strong> Pide cita para cambiar tu documento a CE (tu NIT sigue siendo el mismo).</label></li>
+        <li><input type="checkbox" id="p20"><label for="p20"><strong>Bancos:</strong> Ve presencial con tu CE, e-Visa, pasaporte y nuevo RUT para actualizar tu documento, llaves y exenciones.</label></li>
+      </ul>
+      <div class="links-box">
+        <strong class="links-title">🔗 Cómo buscar cada entidad en Google:</strong>
+        • <strong>SIMIT:</strong> Buscar <em>"SIMIT consulta comparendos"</em><br>
+        • <strong>RUNT:</strong> Buscar <em>"RUNT consulta ciudadano"</em><br>
+        • <strong>DIAN:</strong> <a href="https://agendamientodigital.dian.gov.co" target="_blank">agendamientodigital.dian.gov.co</a> <span class="search-hint">(Buscar: "agendamiento citas DIAN")</span>
+      </div>
+    </div>
+
+    <!-- ERRORES RESUMEN -->
+    <div class="errors-box">
+      <h3>🚨 3 cosas que NO debes hacer</h3>
+      <ul>
+        <li>❌ No elijas "Residencia General" (siempre <strong>R-ETPV</strong>).</li>
+        <li>❌ No olvides darle al botón verde <strong>CARGAR</strong> al subir tus PDF en el FUT.</li>
+        <li>❌ No busques cita los viernes ni los sábados.</li>
+      </ul>
+    </div>
+
+    <!-- CONTACTO -->
+    <div class="contact-card">
+      <h3>🤝 ¿Necesitas ayuda con tu trámite?</h3>
+      <p>Si quieres asesoría personalizada para tu Visa R-ETPV o Cédula de Extranjería, escríbeme:</p>
+      <div class="btn-group">
+        <a class="btn btn-wa" href="https://wa.me/573152188633?text=Hola%2C%20vi%20la%20gu%C3%ADa%20de%20Visa%20R-ETPV%20a%20C%C3%A9dula%20de%20Extranjer%C3%ADa%20y%20necesito%20asesor%C3%ADa." target="_blank">
+          💬 WhatsApp: +57 315 218 8633
+        </a>
+        <a class="btn btn-mail" href="mailto:gerencia.elsicore@gmail.com">
+          ✉️ gerencia.elsicore@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <footer>
+      Guía comunitaria actualizada a 2026 · Tarifas de referencia sujetas a cambios oficiales · Elsicore
+    </footer>
+
+  </div>
+
+  <script>
+    const boxes = document.querySelectorAll('input[type="checkbox"]');
+    const fill = document.getElementById('fill');
+    const pctText = document.getElementById('pct');
+
+    function update() {
+      const done = Array.from(boxes).filter(b => b.checked).length;
+      const pct = Math.round((done / boxes.length) * 100);
+      fill.style.width = pct + '%';
+      pctText.textContent = `${pct}% listo (${done}/${boxes.length})`;
+      boxes.forEach(b => b.closest('li').classList.toggle('done', b.checked));
+    }
+
+    boxes.forEach(b => b.addEventListener('change', update));
+  </script>
+</body>
+</html>
